@@ -1,7 +1,8 @@
 # Nippon by Numbers — Japan national statistics
 
-[![make.fun](https://make.fun/nullurl/statsite-repo/rank.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539)
-[![make.fun](https://make.fun/nullurl/statsite-repo/reward.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539)
+[![make.fun · best-national-statistics-site-20261126-0539](https://make.fun/badge/best-national-statistics-site-20261126-0539.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
+[![rank](https://make.fun/badge/best-national-statistics-site-20261126-0539/nullurl/statsite-repo/rank.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
+[![reward](https://make.fun/badge/best-national-statistics-site-20261126-0539/nullurl/statsite-repo/reward.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
 
 A working national statistics site for Japan: an overview with six headline
 figures, a People &amp; society section (population chart 1950–2100, age
